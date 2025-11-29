@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PC Live Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+<h1>PC Live Config TP1</h1>
+<div class="dashboard">
+    <div class="card" id="cpu">
+        <h2>CPU I9-10850k</h2>
+        <p>--%</p>
+        <div class="bar"><div class="bar-fill" id="cpu-bar"></div></div>
+    </div>
+    <div class="card" id="ram">
+        <h2>RAM DDR4</h2>
+        <p>-- / -- GB</p>
+        <div class="bar"><div class="bar-fill" id="ram-bar"></div></div>
+    </div>
+    <div class="card" id="storage">
+        <h2>Storage SSD</h2>
+        <p>-- / -- GB</p>
+        <div class="bar"><div class="bar-fill" id="storage-bar"></div></div>
+    </div>
+    <div class="card" id="status">
+        <h2>Status</h2>
+        <p>--</p>
+    </div>
+</div>
+
+<div id="chart"></div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
